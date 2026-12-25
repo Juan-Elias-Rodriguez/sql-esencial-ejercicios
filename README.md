@@ -1,6 +1,6 @@
 # SQL Esencial: ejercicios de código
 
-Ejercicios del workshop **SQL Esencial: Domina la Sintaxis y Manipula Datos como un Profesional** (Coderhouse, certificado del 23 de diciembre de 2026).
+Ejercicios del workshop **SQL Esencial: Domina la Sintaxis y Manipula Datos como un Profesional** (Coderhouse, certificado en 2026).
 
 Cada ejercicio de la plataforma pedía **completar o corregir un programa en JavaScript (Node.js)** que simula un concepto de SQL: lee la entrada por `stdin` y escribe el resultado por `stdout`. Acá están las versiones finales, ordenadas por módulo, y los scripts con los que verifiqué que se comportan como un motor SQL real.
 
